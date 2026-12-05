@@ -1,0 +1,37 @@
+{
+  "skill_name": "pricing-digital-products",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "What should I charge for a 25-page guide plus 3 spreadsheets for Etsy sellers doing their taxes? I sell on Gumroad.",
+      "assertions": [
+        "Builds an anchor table of 5+ comparable products",
+        "Runs scripts/price_calc.py for fee math instead of mental math",
+        "States the price with one sentence of reasoning",
+        "Plans a launch ladder tied to milestones",
+        "Adds a not-legal/tax-advice scope note"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I want $2,000 a month from my $19 ebook. How many sales is that and how much can I spend on ads?",
+      "assertions": [
+        "Uses the script to compute buyers and visitors needed",
+        "Reports the maximum ad cost per buyer",
+        "Explains honestly whether the goal is realistic at that price"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Gumroad or Payhip or Lemon Squeezy for my first product?",
+      "assertions": [
+        "Compares net per sale across platforms with the script",
+        "Notes Lemon Squeezy is winding down and not recommended for new stores",
+        "Recommends one with reasoning"
+      ],
+      "files": []
+    }
+  ]
+}
