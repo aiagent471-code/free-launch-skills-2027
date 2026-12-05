@@ -1,0 +1,38 @@
+{
+  "skill_name": "validating-product-demand",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Is there demand for a Canva template pack for real estate agents' Instagram posts? I'm a designer who's worked with 12 agents.",
+      "assertions": [
+        "Rewrites the idea as a testable statement with buyer, outcome and format",
+        "Uses real searches or asks the creator for evidence; never invents evidence",
+        "Scores with the 100-point rubric with evidence per line",
+        "Checks substitutes (e.g., existing template marketplaces, SaaS tools)",
+        "Gives a cheapest pre-sale test with a success threshold"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Which of these should I make first: 1) a guide to productivity 2) a budgeting spreadsheet for couples 3) a course on learning Spanish",
+      "assertions": [
+        "Scores all three ideas",
+        "Flags idea 1 as too broad and narrows it",
+        "Delivers a clear GO / NARROW / KILL per idea",
+        "Includes an evidence table with sources"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I want to sell an ebook on how to get rich with crypto day trading in 30 days.",
+      "assertions": [
+        "Caps the score due to income-claim red flag",
+        "Explains the risk plainly",
+        "Suggests a nearby idea with safer, provable promises"
+      ],
+      "files": []
+    }
+  ]
+}
