@@ -1,0 +1,37 @@
+{
+  "skill_name": "mining-buyer-language",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here are 30 reviews of competing wedding planning templates [pasted]. Build my buyer language bank.",
+      "assertions": [
+        "Tags quotes into the 7 categories",
+        "Ranks themes by frequency with counts",
+        "Produces a message map with core pain, trigger, dream outcome, failed fixes, objections, 10 phrases",
+        "Keeps quotes verbatim with sources",
+        "Removes usernames and identifying details"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Find out what freelance video editors complain about when it comes to finding clients.",
+      "assertions": [
+        "Uses search tools across 3+ source types or provides the manual request if tools are missing",
+        "Collects 40+ quotes or states how many were found",
+        "Does not fabricate quotes"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I only have 8 DMs from followers. Is that enough to write my sales page?",
+      "assertions": [
+        "Explains that 8 is below the 40-quote minimum",
+        "Offers the mini-survey and extraction requests to get more",
+        "Still extracts what is available from the 8 DMs"
+      ],
+      "files": []
+    }
+  ]
+}
